@@ -1,6 +1,4 @@
-
-
-# LozeBridge <p align="left"><img src="assets/icon.png" alt="LozeBridge" width="20" /></p>
+# LozeBridge
 
 had a long time issue ever since transitioning from a windows pc to my macbook where a bunch of my projects were missing plugins that simply were never ported to macos so i figured this would be helpful for other artists
 
