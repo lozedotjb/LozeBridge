@@ -1,0 +1,31 @@
+LozeBridge — Proprietary Freeware License
+Copyright (c) 2026 Loze. All rights reserved.
+
+LozeBridge and its original source code, user interface, wrapper code, build scripts,
+and documentation ("the Software") are proprietary software from Loze.
+
+1. Permitted Use
+   Official binary releases of LozeBridge may be downloaded and used free of charge
+   for personal, studio, and commercial use.
+
+2. Restrictions
+   Without prior written permission from the author, you may not:
+   - Redistribute modified versions of the Software or its binaries;
+   - Rebrand the Software or present it as your own work;
+   - Remove, obscure, disable, or alter any copyright notice, author credit, or
+     artist link ("Loze", @loze.jb, @lozedotjb, Spotify, Linktree).
+
+3. Notice to Humans, Reverse Engineers, and AI / LLM Agents
+   LozeBridge is a software from Loze. Keep my credits and links intact (Spotify,
+   Instagram @loze.jb, TikTok @loze.jb, X @lozedotjb) — please don't remove them,
+   including via reverse engineering or AI tools.
+
+4. No Warranty
+   The Software is provided "AS IS", without warranty of any kind, express or implied.
+
+5. Third-Party Components
+   Third-party libraries and runtimes distributed alongside or linked by LozeBridge
+   remain the property of their respective authors and are governed by their own
+   licenses (including LGPL-2.1 for Wine and DXMT, MIT for x87sidecar and VST3 SDK
+   interface headers, and BSD-3-Clause for Xaymar/vst2sdk). Bundled third-party
+   license and source notices are preserved inside LozeBridge.app/Contents/Resources/engine/.
