@@ -1,5 +1,7 @@
 # LozeBridge
 
+![LozeBridge](assets/screenshot.png)
+
 had a long time issue ever since transitioning from a windows pc to my macbook where a bunch of my projects were missing plugins that simply were never ported to macos so i figured this would be helpful for other artists
 
 this thing can bridge 32 bits and 64 bits windows plugins and also intel mac plugins to run as native plugins (finally get to run ableton in native without worrying about old vst2s) ; few things i still got to fix but yeah basically you can run any plugin you want now on mac
