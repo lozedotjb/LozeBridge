@@ -32,9 +32,10 @@ if you want to help me pay the $99/yr apple dev certificate so macos stops naggi
 
 - Drop your Windows plug-ins (or their folder) onto LozeBridge, tick them, and click **Bridge & Install**.
 - On your first Windows plug-in, LozeBridge asks which folder (or external drive) to keep the Windows runtime in, downloads and SHA-256 verifies it automatically (~206 MB download, ~1 GB unpacked), and bridges your plug-ins right away.
+- **What's in the Windows runtime:** a self-contained **Wine** (macOS x86_64 with MSync) + **DXMT** (Direct3D 11 → Metal) + **x87sidecar** (32-bit FPU compatibility) environment — completely isolated in the folder you choose, without modifying macOS system files. See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) for all component sources and licenses.
 - Move the Windows folder to another drive anytime via **Settings → Move Location…** (LozeBridge updates all bridged plug-ins automatically). Offline? Use **Settings → Install from File…** with the `.tar.xz` asset from Releases.
 
 ## Updates & License
 
 - Check for updates anytime via **LozeBridge → Check for Updates…** (also checks silently on launch).
-- Proprietary freeware by Loze — free for personal, studio, and commercial use. See [LICENSE](LICENSE).
+- Proprietary freeware by Loze — free for personal, studio, and commercial use. See [LICENSE](LICENSE) and [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
